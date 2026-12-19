@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# Generated data and local corpora
+code/chroma_db_nutrisi/
+Dataset/
+
+# Notebook and tool-generated state
+.ipynb_checkpoints/
+.github/modernize/.runtime/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+*.log
